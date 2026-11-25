@@ -199,6 +199,14 @@
       "silo": "gefuehle",
       "cta": "artikel",
       "nachricht": 37
+    },
+    {
+      "datum": "2026-11-25",
+      "id": "kind-haelt-sich-die-ohren-zu-01",
+      "artikel": "kind-haelt-sich-die-ohren-zu",
+      "silo": "reizueberflutung",
+      "cta": "weiterleiten",
+      "nachricht": 38
     }
   ]
 }
