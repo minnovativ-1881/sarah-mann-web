@@ -207,6 +207,14 @@
       "silo": "reizueberflutung",
       "cta": "weiterleiten",
       "nachricht": 38
+    },
+    {
+      "datum": "2026-11-26",
+      "id": "ich-mag-mein-kind-gerade-nicht-01",
+      "artikel": "ich-mag-mein-kind-gerade-nicht",
+      "silo": "eltern",
+      "cta": "test",
+      "nachricht": 39
     }
   ]
 }
