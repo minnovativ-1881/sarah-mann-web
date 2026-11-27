@@ -215,6 +215,14 @@
       "silo": "eltern",
       "cta": "test",
       "nachricht": 39
+    },
+    {
+      "datum": "2026-11-27",
+      "id": "gerechtigkeit-unter-geschwistern-01",
+      "artikel": "gerechtigkeit-unter-geschwistern",
+      "silo": "geschwister",
+      "cta": "verwandt",
+      "nachricht": 40
     }
   ]
 }
